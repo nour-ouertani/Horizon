@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Horizon Academy, école de formation à Sousse, Tunisie." />
+    <title>Horizon Academy | École de Formation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="navbar container">
+        <a href="#home" class="logo">Horizon <span>Academy</span></a>
+        <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <div class="nav-links">
+          <a href="#home">Accueil</a>
+          <a href="#about">À propos</a>
+          <a href="#formations">Formations</a>
+          <a href="#admissions">Admissions</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <a href="#admissions" class="btn btn-outline nav-cta">S’inscrire</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="hero-content container reveal">
+          <p class="eyebrow">École de formation professionnelle</p>
+          <h1>Votre avenir commence ici</h1>
+          <p>
+            Développez vos compétences avec des programmes modernes, encadrés par des
+            professionnels et conçus pour l’emploi de demain.
+          </p>
+          <div class="hero-actions">
+            <a href="#formations" class="btn btn-primary">Explorer les formations</a>
+            <a href="#contact" class="btn btn-secondary">Nous contacter</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section about">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">À propos</p>
+            <h2>Une école au service de votre réussite</h2>
+          </div>
+          <div class="about-grid">
+            <div class="about-card reveal">
+              <h3>Qui nous sommes</h3>
+              <p>
+                Horizon Academy est un centre de formation basé à Sousse, dédié à la
+                préparation de jeunes talents à des métiers innovants et à forte demande.
+              </p>
+            </div>
+            <div class="about-card reveal">
+              <h3>Notre mission</h3>
+              <p>
+                Offrir un accompagnement de qualité, pratique et personnalisé pour aider
+                chaque apprenant à atteindre ses objectifs professionnels.
+              </p>
+            </div>
+            <div class="about-card reveal">
+              <h3>Notre vision</h3>
+              <p>
+                Devenir une référence régionale en matière de formation, d’innovation et
+                d’insertion professionnelle.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="formations" class="section formations">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Formations</p>
+            <h2>Choisissez une filière qui correspond à votre passion</h2>
+          </div>
+          <div class="courses-grid">
+            <article class="course-card reveal">
+              <img src="images/course-marketing.svg" alt="Illustration marketing digital" />
+              <div class="course-content">
+                <h3>Marketing digital</h3>
+                <p>Maîtrisez les outils de communication, publicité et stratégies en ligne.</p>
+              </div>
+            </article>
+            <article class="course-card reveal">
+              <img src="images/course-design.svg" alt="Illustration design graphique" />
+              <div class="course-content">
+                <h3>Design graphique</h3>
+                <p>Apprenez à créer des visuels impactants et à maîtriser les logiciels de référence.</p>
+              </div>
+            </article>
+            <article class="course-card reveal">
+              <img src="images/course-it.svg" alt="Illustration informatique" />
+              <div class="course-content">
+                <h3>Informatique</h3>
+                <p>Développez vos compétences en développement web, bureautique et support technique.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="admissions" class="section admissions">
+        <div class="container admissions-grid">
+          <div class="admission-info reveal">
+            <p class="eyebrow">Admissions</p>
+            <h2>Inscrivez-vous en 3 étapes simples</h2>
+            <ul class="steps-list">
+              <li><strong>1.</strong> Remplissez le formulaire d’inscription.</li>
+              <li><strong>2.</strong> Sélectionnez votre formation.</li>
+              <li><strong>3.</strong> Recevez votre confirmation et commencez votre parcours.</li>
+            </ul>
+          </div>
+          <form class="admission-form reveal" id="admissionForm" novalidate>
+            <label>
+              Nom complet
+              <input type="text" id="name" name="name" placeholder="Votre nom" />
+            </label>
+            <label>
+              Email
+              <input type="email" id="email" name="email" placeholder="Votre email" />
+            </label>
+            <label>
+              Téléphone
+              <input type="tel" id="phone" name="phone" placeholder="Votre téléphone" />
+            </label>
+            <label>
+              Formation
+              <select id="course" name="course">
+                <option value="">Sélectionnez une formation</option>
+                <option>Marketing digital</option>
+                <option>Design graphique</option>
+                <option>Informatique</option>
+              </select>
+            </label>
+            <button type="submit" class="btn btn-primary">Envoyer ma demande</button>
+            <p class="form-message" id="formMessage" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact">
+        <div class="container contact-grid">
+          <div class="contact-info reveal">
+            <p class="eyebrow">Contact</p>
+            <h2>Nous sommes là pour vous accompagner</h2>
+            <p>Adresse : 14 Rue de la Réussite, Sousse, Tunisie</p>
+            <p>Téléphone : +216 73 000 000</p>
+            <p>Email : contact@horizonacademy.tn</p>
+            <form class="contact-form" id="contactForm" novalidate>
+              <label>
+                Nom
+                <input type="text" id="contactName" name="contactName" />
+              </label>
+              <label>
+                Email
+                <input type="email" id="contactEmail" name="contactEmail" />
+              </label>
+              <label>
+                Message
+                <textarea id="contactMessage" name="contactMessage" rows="4"></textarea>
+              </label>
+              <button type="submit" class="btn btn-secondary">Envoyer</button>
+              <p class="form-message" id="contactFormMessage" aria-live="polite"></p>
+            </form>
+          </div>
+          <div class="map reveal">
+            <iframe
+              src="https://www.google.com/maps?q=Sousse%20Tunisie&output=embed"
+              loading="lazy"
+              title="Carte de Sousse"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <p>© <span id="year"></span> Horizon Academy. Tous droits réservés.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook">Facebook</a>
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
